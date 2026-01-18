@@ -438,6 +438,7 @@ export default function App() {
       setIsCandleLit(true);
       setFireworksActive(false);
       setHasAnimationCompleted(false);
+      setHasStarted(true);
       return;
     }
 
@@ -488,9 +489,7 @@ export default function App() {
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.code !== "Space" && event.key !== " ") {
-        return;
-      }
+      
       event.preventDefault();
       if (!hasStarted) {
         playBackgroundMusic();
