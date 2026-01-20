@@ -77,9 +77,9 @@ const BACKGROUND_FADE_START = Math.max(
 );
 
 const TYPED_LINES = [
-  "> Arif",
+  "> Ramdin",
   "...",
-  "> today is your birthday",
+  "> my dear COCO today is your birthday bbg",
   "...",
   "> so i made you this computer program",
   "...",
