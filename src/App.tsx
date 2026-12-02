@@ -77,13 +77,13 @@ const BACKGROUND_FADE_START = Math.max(
 );
 
 const TYPED_LINES = [
-  "> Ramdin",
+   "> ٩(◕‿◕)۶ Tabitha ٩(◕‿◕)۶",
   "...",
-  "> my dear COCO today is your birthday bbg",
+  ">٩(◕‿◕)۶ my dear BUBU I am so much in LOVE with you !!",
   "...",
-  "> so i made you this computer program",
+  ">٩(◕‿◕)۶HAPPYY 20TH BIRTHDAYYY cutu BUBUUUU!!!HELLOKITYY!!CBD٩(◕‿◕)۶",
   "...",
-  "٩(◕‿◕)۶ ٩(◕‿◕)۶ ٩(◕‿◕)۶"
+  "٩(◕‿◕)۶ ٩(◕‿◕)۶ ٩(◕‿◕)۶",
 ];
 const TYPED_CHAR_DELAY = 100;
 const POST_TYPING_SCENE_DELAY = 1000;
